@@ -65,9 +65,9 @@ advanced-ml-predictive-analytics/
 
 └── insurance-cost-analysis/         # Predicción de costes de seguros (Regresión)
 
-    ├── notebooks/
+   ├── notebooks/
     
-    └── README.md
+   └── README.md
 
 ---
 
@@ -99,4 +99,6 @@ Rebeca Soto — Data Analyst, BI & AI Operations Specialist
 
 ## 📜 Licencia
 
-Este proyecto está bajo la Licencia MIT. Consulta el archivo LICENSE para más información.
+Este proyecto está bajo la Licencia MIT.
+
+Consulta el archivo LICENSE para más información.
