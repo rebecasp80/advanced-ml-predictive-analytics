@@ -44,19 +44,33 @@ El proyecto sigue la metodología **PACE (Plan, Analyze, Construct, Execute)**:
 ## 📁 Estructura del repositorio
 
 salifort-motors-employee-retention/
+
 ├─ data/
+
 │  └─ HR_capstone_dataset.csv
+
 ├─ notebooks/
+
 │  └─ salifort_retention_model.ipynb
+
 ├─ docs/
+
 │  ├─ PACE_Salifort_Motors_Employee_Retention.docx
+
 │  └─ Executive_Summary_Salifort_Motors.pdf
+
 ├─ images/
+
 │  ├─ 01_dataset_head.jpeg
+
 │  ├─ 02_target_distribution.jpeg
+
 │  ├─ ...
+
 │  └─ 12_roc_curve.jpeg
+
 ├─ README.md
+
 └─ requirements.txt
 
 ---
