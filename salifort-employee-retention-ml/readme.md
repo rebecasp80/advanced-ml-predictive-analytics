@@ -96,7 +96,9 @@ Las visualizaciones clave incluyen:
 
 ## 🏁 Autor
 Proyecto desarrollado por Rebeca Soto como parte de su portafolio profesional de análisis de datos y modelado predictivo.
+
 📅 Julio 2026  
+
 📍 Mijas, Andalucía, España
 
 ---
