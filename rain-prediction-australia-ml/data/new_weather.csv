@@ -1,0 +1,4 @@
+Date,Location,MinTemp,MaxTemp,Rainfall,Evaporation,Sunshine,WindGustDir,WindGustSpeed,WindDir9am,WindDir3pm,WindSpeed9am,WindSpeed3pm,Humidity9am,Humidity3pm,Pressure9am,Pressure3pm,Cloud9am,Cloud3pm,Temp9am,Temp3pm,RainYesterday,Season
+2024-01-05,Sydney,18.2,27.5,0.0,5.4,8.1,N,41,NW,N,13,22,65,48,1012.3,1010.8,3,2,22.1,26.7,No,Summer
+2024-03-12,Melbourne,12.4,19.8,1.2,3.1,6.3,SW,52,S,SE,19,24,72,55,1015.6,1013.2,5,4,15.8,18.9,Yes,Autumn
+2024-07-21,Perth,7.9,16.4,4.8,2.7,4.0,E,48,NE,E,11,17,82,63,1020.1,1018.4,7,6,10.2,14.7,Yes,Winter
